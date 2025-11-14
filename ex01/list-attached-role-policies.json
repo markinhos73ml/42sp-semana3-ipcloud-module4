@@ -1,0 +1,8 @@
+{
+    "AttachedPolicies": [
+        {
+            "PolicyName": "StudentPolicyDay04",
+            "PolicyArn": "arn:aws:iam::041413184981:policy/StudentPolicyDay04"
+        }
+    ]
+}
